@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cover Letter - Marco C. Villanueva</title>
+<style>
+  body {
+    font-family: "Times New Roman", serif;
+    font-size: 13pt;
+    width: 8.5in;
+    height: 11in;
+    margin: 1in;
+    line-height: 1.5;
+    text-align: justify;
+  }
+  .right {
+    text-align: right;
+    margin-bottom: 20px;
+  }
+  .indent {
+    text-indent: 0.5in;
+    margin-top: 0.3em;
+    margin-bottom: 0.3em;
+  }
+</style>
+</head>
+<body>
+
+  <div class="right">
+    Marco C. Villanueva<br>
+    Blk. 1 Lot 2, Buenos Aires Street<br>
+    Pallas Athena Executive Village, Anabu 2-C<br>
+    Imus, Cavite<br>
+    October 8, 2025
+  </div>
+
+  Ms. Shermain Gonzalez<br>
+  Shawarma Shock<br>
+  Robinsons Place Imus<br>
+  Gen. Aguinaldo Highway, Imus, Cavite<br><br>
+
+  Dear Ms. Gonzalez,<br><br>
+
+  <p class="indent">
+    I am writing this letter to express my interest in the position available at Shawarma Shock as a cleaner, cashier, or assistant service staff. Although I don’t have formal experience in this kind of work, I do have some knowledge and understanding of customer service and basic shop duties. I am eager to learn more and willing to be trained to perform the tasks properly.
+  </p>
+
+  <p class="indent">
+    I consider myself a hardworking, responsible, and fast-learning person. I can easily adapt to new environments and work well with others. I also understand the importance of cleanliness, good service, and teamwork—qualities that I believe are important in maintaining a good experience for customers.
+  </p>
+
+  <p class="indent">
+    I would be very grateful for the opportunity to be part of your team and to show my dedication through hard work and reliability. Thank you for taking the time to read my letter. I have attached my résumé for your reference and look forward to the chance to be interviewed.
+  </p>
+
+  <br><br>
+
+  Yours sincerely,<br><br><br>
+
+  Marco C. Villanueva<br><br>
+
+  Attachment: Resume
+
+</body>
+</html>
